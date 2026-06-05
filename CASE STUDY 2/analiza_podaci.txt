@@ -1,0 +1,18 @@
+Sažetak analize bakšiša
+============================
+Ukupno zapisa u datasetu: 244
+Zapisa korištenih u analizi: 244
+
+Prosječni bakšiš po danu (%):
+  Thur: 16.1%
+  Fri: 17.0%
+  Sat: 15.3%
+  Sun: 16.7%
+
+Prosječni bakšiš za pušače i nepušače (%):
+  Yes: 16.3%
+  No: 15.9%
+
+Prosječan račun po terminu obroka (USD):
+  Lunch: 17.17
+  Dinner: 20.80
